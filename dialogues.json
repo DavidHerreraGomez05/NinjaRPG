@@ -1,0 +1,552 @@
+{
+  "default": {
+    "default": [
+      ["No tengo nada que decirte ahora mismo."]
+    ]
+  },
+
+  "OldMan3": {
+        "default": [
+            [
+                "Respiras distinto que ayer. Eso está bien.",
+                "No como quien ya no esperaba despertar.",
+                "Estás en Sakuramori. Te sacamos del río hace seis días, más muerto que vivo.",
+                "Los pétalos no dejaron de caer mientras dormías. Aquí lo tomamos como una señal, aunque no sepamos de qué.",
+                "No preguntes por qué has perdido la memoria. No lo sé.",
+                "Desconfía de cualquiera que diga conocer la respuesta con total certeza.",
+                "A veces el olvido es una herida. Otras, un techo que alguien levantó para protegerte.",
+                "No sabremos cuál es tu caso hasta que recorras tu propio camino.",
+                "Pero no irás muy lejos con las manos vacías.",
+                "Ve a ver a Tomoji, el hombre que cuida los cerezos al lado del arco de tori.",
+                "Es más de lo que aparenta. Dile que vas de mi parte.",
+                "Cuando regreses hablaremos de cuál será tu primer destino."
+            ],
+            [
+                "Ve a ver a Tomoji. Esa conversación puede esperar hasta que vuelvas mejor preparado."
+            ],
+            [
+                "El arco de tori está junto a los cerezos más viejos. No tiene pérdida."
+            ]
+        ],
+
+        "espada_inicio": [
+            [
+                "Ya hueles distinto. A savia vieja y a hierro que todavía no es realmente tuyo.",
+                "Tomoji no entrega esa espada a cualquiera. Cuídala mejor de lo que él pudo hacerlo.",
+                "Ahora sí, hablemos de tu camino.",
+                "El Bosque de Mujina lleva semanas gimiendo durante la noche.",
+                "Los animales han dejado de cruzar hasta nuestros huertos.",
+                "Algo grande se ha asustado allí dentro.",
+                "Ve al bosque. Escucha antes de desenvainar, siempre que puedas.",
+                "Si consigues atravesarlo, el camino principal te llevará hasta Shioura.",
+                "Es el puerto más importante de esta costa.",
+                "Allí encontrarás más respuestas de las que nosotros podemos darte.",
+                "Antes de llegar hay un lugar que los mapas antiguos aún recuerdan y los nuevos han olvidado.",
+                "Un pueblo entre bambúes que dejó de responder hace años.",
+                "No te envío allí. Todavía no.",
+                "Pero si el camino te acerca, no finjas que nunca oíste hablar de él.",
+                "Las cosas que la gente deja de nombrar no desaparecen. Solo esperan.",
+                "Ve. El bosque no miente, pero tampoco espera."
+            ],
+            [
+                "El bosque sigue gimiendo. Eso no ha cambiado. ¿Y tú, a qué esperas?"
+            ],
+            [
+                "Todavía respiras como quien busca algo que no sabe que ha perdido. El camino empieza en el bosque."
+            ],
+            [
+                "Escucha la lluvia. Nunca pide permiso para caer. Aprende de ella."
+            ]
+        ],
+        "post_boss": [
+            [
+                "Hueles a savia y a miedo ajeno.",
+                "Bien. Eso significa que escuchaste antes de golpear.",
+                "O que tuviste suerte.",
+                "Con el tiempo aprenderás a distinguir una cosa de la otra.",
+                "Lo que habitaba ese bosque no despertó por maldad.",
+                "Despertó por miedo.",
+                "Y el miedo, cuando crece demasiado, deja de distinguir entre un enemigo y un viajero.",
+                "Espero que hayas comprendido eso.",
+                "El bosque respira distinto desde esta mañana.",
+                "Se nota incluso aquí, en la forma en que la luz atraviesa los cerezos.",
+                "Sanará despacio.",
+                "Y bastará un descuido para volver a asustarlo.",
+                "Ahora el camino hacia el oeste está abierto.",
+                "Cruza el Bosque de Mujina y sigue el Camino Grande hasta Shioura.",
+                "No olvides lo que aprendiste hoy.",
+                "La espada no será suficiente."
+            ],
+            [
+                "El bosque no miente. Hoy, al menos, ha dejado de gritar."
+            ]
+        ]
+    },
+
+  "SamuraiRed": {
+        "default": [
+            [
+                "¡Ah! Perdona, perdona. No esperaba que despertaras justo ahora.",
+                "Iba a cambiarte el paño de la frente y... da igual. ¿Cómo te encuentras?",
+                "No, espera, no contestes todavía. Tengo que avisar a alguien. Esto es más importante que mi curiosidad.",
+                "El hermano Eishun lleva días esperando a que despertaras.",
+                "Dice que no espera nada, que solo escucha, pero pregunta por ti cada mañana.",
+                "Está en el patio principal, junto al cerezo más grande. No tiene pérdida.",
+                "Ve. Yo terminaré de recoger esto.",
+                "Perdona si he sido brusco. Bienvenido a Sakuramori... aunque no sé si esa es la bienvenida adecuada para alguien sin recuerdos."
+            ],
+            [
+                "Perdona, perdona. ¿Te he golpeado con la escoba? No, ¿verdad? Bien, bien."
+            ],
+            [
+                "¿Irás algún día a Shioura? Nosotros cambiamos arroz por sal y pescado seco allí. Dicen que es enorme, aunque yo nunca he ido."
+            ],
+            [
+                "Los novicios cuentan historias sobre un pueblo entre bambúes que quedó en silencio de la noche a la mañana."
+            ],
+            [
+                "Perdona, no debería repetir esas historias. Si el hermano Eishun me oyera..."
+            ],
+            [
+                "No es que tenga miedo de la oscuridad. Solo creo que es mejor ver por dónde pisas."
+            ]
+        ],
+        "post_boss": [
+            [
+                "¡Has vuelto! Perdona, perdona, no quería gritar así.",
+                "Es que todo el mundo habla de que el bosque se ha quedado en silencio de golpe.",
+                "¿De verdad era tan grande como dicen?",
+                "No, espera. Mejor no me lo cuentes todavía.",
+                "Prefiero imaginármelo un poco más pequeño de lo que seguramente era.",
+                "Esta mañana un kodama llegó hasta el borde del huerto.",
+                "Los mayores dicen que no aparecía ninguno desde hacía meses.",
+                "Se quedó mirando las flores un momento y luego desapareció.",
+                "Perdona si suena a tontería, pero se me puso la piel de gallina."
+            ],
+            [
+                "Todavía me cuesta creer que entraras en ese bosque y hayas vuelto."
+            ],
+            [
+                "Perdona que lo repita tanto... pero de verdad me impresiona."
+            ]
+        ]
+    },
+
+  "Samurai": {
+        "default": [
+            [
+                "Así que Eishun te ha enviado conmigo.",
+                "No hacía falta que me lo dijeras. Se le nota cuando pone a alguien a prueba antes de encariñarse.",
+                "Antes de plantar árboles en esta tierra, empuñaba otra cosa.",
+                "No voy a contarte historias de guerra. Ya hay demasiados viejos que hablan de ellas como si fueran hazañas.",
+                "Cuando terminó, no conservé nada que mereciera la pena... salvo esto.",
+                "La enterré bajo este cerezo el mismo día que lo planté.",
+                "Pensé que, si el acero se pudría bajo las raíces, quizá algo bueno crecería sobre él.",
+                "Pero no se pudrió. El acero viejo es demasiado terco.",
+                "El árbol sí creció fuerte. Así que algo bueno salió de todo aquello.",
+                "Se llama Hazakura.",
+                "El cerezo que permanece cuando ya no queda ninguna flor.",
+                "Ese nombre se lo puse yo. Los nombres de los herreros no significan nada.",
+                "Toma. No te la doy porque crea que la mereces.",
+                "Te la doy porque enterrada ya no sirve de nada, y ahí fuera la vas a necesitar.",
+                "Ahora vuelve con Eishun. Seguro que ya sabe adónde quiere enviarte."
+            ]
+        ],
+        "espada_inicio": [
+            [
+                "Cuídala. No por respeto a mí, sino por respeto a todo lo que costó que llegara hasta tus manos."
+            ],
+            [
+                "Como digo yo: una espada no pesa por el acero. Pesa por quien la llevó antes."
+            ],
+            [
+                "No vuelvas a darme las gracias. Ya te las di yo a ti, aunque no lo notaras."
+            ],
+            [
+                "Cuando llegue el momento, el camino principal te llevará directo hasta Shioura. Me gusta su gente. Hablan claro."
+            ],
+            [
+                "Si encuentras el puente Akabashi cerrado por soldados del Shogun, no pierdas el tiempo discutiendo con ellos."
+            ]
+        ],
+        "post_boss": [
+            [
+                "Vaya. Así que Hazakura no ha estado ociosa después de todo.",
+                "Como digo yo: un acero que pasa demasiado tiempo guardado olvida para qué existe.",
+                "Me alegra que hayas sido tú quien se lo recordara.",
+                "Esta mañana vi brotar hojas nuevas en una parte del huerto que llevaba años seca.",
+                "No sé si tiene que ver contigo.",
+                "Pero llevo demasiados años cuidando árboles para creer en ciertas casualidades.",
+                "No lo tomes como un cumplido fácil.",
+                "Lo que hiciste ahí dentro no se te ha subido a la cabeza.",
+                "Eso ya es más de lo que puedo decir de mí cuando tenía tu edad.",
+                "Ve con cuidado hacia Shioura.",
+                "Y sigue cuidando esa espada."
+            ],
+            [
+                "Han brotado hojas donde antes no había nada."
+            ],
+            [
+                "Como digo yo: hasta la tierra más cansada recuerda lo que fue."
+            ]
+        ]
+    },
+
+  "Monk2": {
+        "default": [
+            [
+                "Ya estás despierto, y seguro que todavía no has comido.",
+                "Eso se arregla con caldo.",
+                "Siéntate un momento antes de que Eishun o Tomoji te pongan a trabajar.",
+                "El pescado seco que estás comiendo viene de Shioura.",
+                "Es el puerto más grande de toda esta costa.",
+                "Sin ellos, aquí viviríamos solo de arroz... y de las disculpas del pobre Ittetsu.",
+                "Hace unas estaciones, el pescado de cierto afluente empezó a aparecer con las venas negras.",
+                "Los pescadores de Shioura dejaron de faenar allí.",
+                "También hablan de un pueblo entre bambúes que quedó en silencio hace muchos años.",
+                "Yo no meto las manos en aguas que no conozco.",
+                "Ni el remo, si puedo evitarlo.",
+                "Anda, come antes de que el caldo se enfríe."
+            ],
+            [
+                "¿Ya tienes espada? Tomoji no comparte esa historia con cualquiera. Cuídala."
+            ],
+            [
+                "Con esta sal no hay caldo que se sostenga. Habrá que traer más de Shioura."
+            ],
+            [
+                "No entiendo de política. Solo sé que antes el pescado no venía con las venas negras."
+            ],
+            [
+                "Vuelve para cenar. Si tardas, te guardaré un cuenco igualmente."
+            ]
+        ],
+        "post_boss": [
+            [
+                "¡Ahí está el que hizo callar al bosque!",
+                "Eso se arregla con caldo.",
+                "Y hoy más que nunca.",
+                "Siéntate. Te has ganado un cuenco bien caliente.",
+                "Desde esta mañana han vuelto animales a los huertos.",
+                "Llevaban semanas sin acercarse.",
+                "Hasta el comerciante del camino pudo seguir viaje hacia Shioura.",
+                "Dicen que abrirá una tienda allí.",
+                "Me alegro por él.",
+                "Aunque echaré de menos su charla cuando iba a comprar sal.",
+                "Come antes de marcharte.",
+                "Sea lo que sea que te espere en el Camino Grande, es mejor afrontarlo con el estómago lleno."
+            ],
+            [
+                "Los animales siguen volviendo poco a poco. Buena señal."
+            ],
+            [
+                "De bosques sé poco, pero si hiciera falta también los cocinaría. Es broma... casi siempre."
+            ]
+        ]
+    },
+
+    "GreenPig": {
+        "default": [
+            [
+                "¡Ah, viajero! Llegas justo a tiempo. No para pasar, me temo, pero sí para hacerme un poco de compañía.",
+                "Mira esto. El camino más estrecho de toda la ruta y a Kotetsu se le ocurre asustarse justo aquí.",
+                "Las ruedas han quedado atrapadas entre estas rocas. No puedo avanzar ni retroceder.",
+                "La culpa no es de la mula. El bosque lleva toda la semana gimiendo.",
+                "Kotetsu sabe distinguir un bosque tranquilo de uno que no lo está. Yo tampoco la culpo.",
+                "Así que aquí estamos. Tú, yo y un carro lleno de mercancías que no irá a ninguna parte.",
+                "Si vas a entrar en ese bosque, hazme un favor.",
+                "Sea lo que sea que esté haciendo esos gemidos... acaba con ello.",
+                "Kotetsu te lo agradecerá casi tanto como yo."
+            ],
+            [
+                "Kotetsu, quieta. Quieta, te digo... Perdona, viajero. ¿Qué decías?"
+            ],
+            [
+                "Con el camino bloqueado y el puente cerrado por soldados, esta será la peor semana de mi carrera."
+            ],
+            [
+                "Todo tiene arreglo, hasta la mala suerte. Mi mula parece empeñada en demostrar lo contrario."
+            ]
+        ],
+        "post_boss": [
+            [
+                "¡Escucha! Bueno... precisamente ese es el asunto. Ya no se oye nada.",
+                "El bosque dejó de gemir hace un rato y Kotetsu ha vuelto a comportarse como siempre.",
+                "No sé qué hiciste ahí dentro y casi prefiero no saberlo.",
+                "Te debo una.",
+                "Ahora por fin podré llegar a Shioura.",
+                "Voy a abrir una tienda allí. Nada de dormir al raso otra vez.",
+                "Cuando llegues al puerto, búscame.",
+                "Te haré buen precio. Al menos la primera vez."
+            ]
+        ],
+        "post_boss2": [
+            [
+                "¡Mira quién ha venido! El de la espada silenciosa.",
+                "Bienvenido a mi tienda de verdad. Con techo, suelo firme y sin un carro bloqueando el paso.",
+                "Kotetsu está fuera, tranquila por primera vez en mucho tiempo.",
+                "Todo tiene arreglo, hasta la mala suerte.",
+                "Al final terminé con un mejor puesto y una buena historia que contar.",
+                "Échale un vistazo a la mercancía.",
+                "Para ti habrá precio de viejo conocido."
+            ],
+            [
+                "Kotetsu ya ni se inmuta con el ruido del puerto."
+            ],
+            [
+                "Todo tiene arreglo, hasta la mala suerte. Pregúntale a mi cuenta de ahorros desde que abrí esta tienda."
+            ],
+            [
+                "Ese acero merece un buen mantenimiento. Creo que tengo justo lo que necesitas."
+            ]
+        ]
+    },
+
+    "Donkey" : {
+        "default" : [
+            ["Soy un burro idiota",
+            "¿Que crees que dicen los burros?"
+            ]
+        ]
+
+    },
+
+    "Cavegirl": {
+        "default": [
+            [
+                "No hace falta que pagues nada. Si quieres, siéntate un momento.",
+                "He preparado más brochetas de las que puedo comer yo sola.",
+                "El humo se va a ir igual, así que mejor que alguien las aproveche.",
+                "Toma. Prueba una.",
+                "Solo un poco. Quiero saber si la salsa de hoy salió mejor que la de ayer.",
+                "Cambia con mi humor. No sabría decirte por qué.",
+                "Hace muchos años fui soldado del Shogunato.",
+                "Ahora solo cocino.",
+                "No guardo rencor a los muchachos que vigilan el puente.",
+                "Hacen lo que les mandan, igual que hice yo en su momento.",
+                "Tampoco culpo a los viajeros que maldicen el bloqueo.",
+                "Lo único que puedo hacer es asegurarme de que nadie pase hambre.",
+                "Ni soldados ni viajeros.",
+                "Con el estómago lleno, hasta los problemas pesan menos.",
+                "Eso lo aprendí sirviendo, no cocinando."
+            ],
+            [
+                "¿Otra vez por aquí? Siéntate. Siempre hay brochetas de sobra."
+            ],
+            [
+                "Los soldados del puente vienen a comer cuando cambian el turno. Yo no les pregunto por su trabajo."
+            ],
+            [
+                "Con el estómago lleno, hasta los problemas pesan menos. Aunque el puente siga cerrado."
+            ]
+        ]
+    },
+
+    "Jinbei": {
+        "default": [
+            [
+                "Otro más esperando a que abran el puente.",
+                "Si quieres, siéntate. Hay sitio de sobra en esta mesa.",
+                "No muerdo.",
+                "El general Kuroda no cierra un puente por capricho.",
+                "Serví bajo su mando hace muchos años.",
+                "Después dejé las armas del Shogunato por motivos que prefiero no recordar.",
+                "Kuroda es un hombre de orden, no de crueldad.",
+                "Si ha cerrado el puente, alguien le dio una razón que él considera suficiente.",
+                "Eso no significa que tenga razón.",
+                "Solo significa que es un hombre predecible.",
+                "He viajado mucho más lejos de lo que imagina la mayoría de la gente.",
+                "Muy al norte, donde los mapas empiezan a quedarse sin tinta.",
+                "Allí vi un cielo que no tenía el color que debería.",
+                "Solo lo vi desde lejos.",
+                "No tuve el valor de acercarme más.",
+                "Espero que tus pasos nunca te lleven tan al norte como me llevaron los míos."
+            ],
+            [
+                "El vino de esta posada no está mal. No esperes que invite."
+            ],
+            [
+                "Kuroda contaba los pasos de sus soldados antes de cada marcha. Ese tipo de hombre no hace nada sin medir las consecuencias."
+            ],
+            [
+                "Cuanto más al norte viajes, menos gente querrá hablar de lo que hay allí."
+            ]
+        ]
+    },
+
+    "GiantRacoon": {
+    "default": [
+      [
+        "¿Un simple humano ha llegado hasta aquí?",
+        "Tus pasos huelen a miedo... y a pescado salado.",
+        "Prepárate, porque de este bosque no vas a salir."
+      ]
+    ]
+  },
+
+  "GiantBamboo": {
+    "default": [
+      [
+        "Cruj... Crack...",
+        "Mi madera es más dura que tu acero forjado."
+      ]
+    ]
+  },
+
+  "Knight": {
+        "default": [
+            [
+                "Knight: ¡Alto ahí!",
+                "Knight: Este puente permanece cerrado por orden directa del general Kuroda.",
+                "Knight: Nadie cruza sin un sello oficial.",
+                "Knight: ¡Como manda el reglamento!",
+                "Knight: ¡Achís!",
+                "GladiatorBlue: Salud, Daigoro-dono.",
+                "Knight: ...",
+                "Knight: No hace falta que digas «salud», Kotaro. Le resta seriedad al asunto.",
+                "GladiatorBlue: ¿Eso también lo dice el reglamento, Daigoro-dono?",
+                "Knight: Como decía. Nadie cruza.",
+                "Knight: Ni con espada, ni sin ella, ni con cara de venir de un templo.",
+                "Knight: Aquí importan el sello, el papel y el procedimiento.",
+                "GladiatorBlue: ¿Nosotros tenemos un sello oficial?",
+                "Knight: ¡Kotaro!",
+                "GladiatorBlue: Pensé que quizá deberíamos enseñárselo. Para dar ejemplo.",
+                "Knight: ...",
+                "Knight: El caso es que el puente está cerrado.",
+                "Knight: Da media vuelta.",
+                "Knight: O no la des, pero no vas a cruzar de ninguna manera.",
+                "Knight: ¡Como manda el reglamento!"
+            ],
+            [
+                "Sigue cerrado. Sigue siendo por orden de Kuroda. Y sigo sin poder hacer nada al respecto."
+            ],
+            [
+                "Ahórranos a los dos el mal trago y da media vuelta."
+            ],
+            [
+                "Ya te he dicho que esta cerrado."
+            ]
+        ],
+
+        "post_boss2": [
+            [
+                "Knight: Sigue cerrado. Sigue siendo por orden de Kuroda. Y sigo sin poder hacer nada al respecto.",
+                "Knight: Ahórranos a los dos el mal trago y da media vuelta.",
+                "GladiatorBlue: Ha vuelto, Daigoro-dono. ¿Contamos eso como intento de soborno?",
+                "Knight: No ha dicho nada, Kotaro.",
+                "GladiatorBlue: Ya, pero la intención se le nota en la cara."
+            ],
+            [
+                "Sigue cerrado. Sigue siendo por orden de Kuroda. Y sigo sin poder hacer nada al respecto."
+            ],
+            [
+                "Ahórranos a los dos el mal trago y da media vuelta."
+            ],
+            [
+                "Ya te he dicho que esta cerrado."
+            ]
+        ],
+
+        "puente_abierto": [
+            [
+                "Knight: Por orden superior, el bloqueo del puente Akabashi queda levantado con efecto inmediato.",
+                "Knight: Ya era hora, la verdad.",
+                "Knight: Llevábamos aquí plantados desde hace...",
+                "Knight: ¿Cuánto llevamos, Kotaro?",
+                "GladiatorBlue: Veintitrés días, Daigoro-dono. Los he contado.",
+                "Knight: ¿Veintitrés días has estado contando días?",
+                "GladiatorBlue: También conté pájaros y tablas del puente.",
+                "GladiatorBlue: Así el tiempo pasa más deprisa.",
+                "Knight: ...",
+                "Knight: En fin. Puedes cruzar.",
+                "Knight: No creas que esto es un fracaso del sistema.",
+                "Knight: Simplemente las circunstancias han cambiado.",
+                "Knight: ¡Como manda el reglamento!",
+                "Knight: ¡Achís!",
+                "GladiatorBlue: Salud, Daigoro-dono.",
+                "Knight: Gracias Kotaro",
+                "GladiatorBlue: Que tengas buen viaje.",
+                "GladiatorBlue: Daigoro dice que da miedo, pero en realidad se alegra de que hayas venido.",
+                "GladiatorBlue: Llevaba veintitrés días de mal humor.",
+                "Knight: ¡Kotaro!"
+            ],
+            [
+                "Puedes cruzar sin problema. Ya lo sabes. ",
+                "No hace falta que finjas que lo preguntas cada vez.",
+                "Aunque se agradece el respeto por el procedimiento."
+            ],
+            [
+                "No hace falta que preguntes cada vez. El puente sigue abierto."
+            ],
+            [
+                "¡Alto ahí, en nombre del—! No, así no suena bien tampoco. A ver..."
+            ]
+        ]
+    },
+
+  "GladiatorBlue": {
+        "default": [
+            [
+                "..."
+            ]
+        ],
+
+        "puente_abierto": [
+            [
+                "Treinta y una tablas.",
+                "Treinta y dos si cuento la que está rota."
+            ]
+        ]
+    },
+
+    "Princess": {
+    "default": [
+      [
+        "Otro más que llega con el barro de Sakuramori en las botas.",
+        "Los monjes solo mandan gente hasta aquí cuando ya no saben qué hacer con ella.",
+        "No te lo tomes a mal. Es solo la verdad.",
+        "Sé lo del puente.",
+        "Todo el mundo en tres pueblos a la redonda sabe lo del puente.",
+        "El general Kuroda lo cerró hace semanas por una supuesta actividad sospechosa río arriba.",
+        "Desde entonces, la mitad del mercado depende del humor de sus soldados.",
+        "Eso ya lo arreglo yo. Dame un poco de tiempo.",
+        "Mientras tanto, respira. Aquí al menos se come.",
+        "Shioura alimenta a media costa.",
+        "Pero llevo meses ocultando un problema que no es mío.",
+        "Cada vez aparecen más peces con las venas negras.",
+        "La gente mira río arriba con miedo en lugar de esperanza.",
+        "Yo ya no tengo tiempo para fingir que no pasa nada."
+      ],
+      [
+        "Eso ya lo arreglo yo. Aunque a veces me gustaría que alguien lo arreglara por mí."
+      ],
+      [
+        "El mercado abre al amanecer. Si vienes después, tendrás que esperar tu turno como todos."
+      ],
+      [
+        "No mires tanto el puente. Mira el mar. Ese todavía no me ha dado ningún disgusto esta semana."
+      ]
+    ],
+
+    "puente_abierto": [
+      [
+        "Corre la voz de que el bosque de bambú ha dejado de gemir.",
+        "No sé qué hiciste ahí dentro y, sinceramente, prefiero no conocer los detalles.",
+        "Pero el general Kuroda ya no tiene excusa para mantener cerrado el puente.",
+        "Ya le he hecho llegar mi opinión con toda la cortesía que he podido reunir.",
+        "El puente Akabashi vuelve a estar abierto desde hoy.",
+        "Eso ya lo arreglo yo.",
+        "Ahora ve donde tengas que ir."
+      ],
+      [
+        "El puente ya está abierto. Espero no tener que volver a discutir por ese asunto."
+      ],
+      [
+        "Hay demasiadas cosas que dependen de un solo puente."
+      ],
+      [
+        "Shioura vuelve a respirar un poco mejor."
+      ]
+    ]
+  }
+}

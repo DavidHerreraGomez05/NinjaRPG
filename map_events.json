@@ -1,0 +1,99 @@
+{
+  "boss1_dead": [
+    {
+      "room": "3,2",
+      "layer": "block",
+      "x": 21,
+      "y": 4,
+      "new_tile": -1,
+      "collision": 0
+    },
+    {
+      "room": "3,2",
+      "layer": "block",
+      "x": 21,
+      "y": 5,
+      "new_tile": -1,
+      "collision": 0
+    },
+    {
+      "room": "3,2",
+      "layer": "block",
+      "x": 21,
+      "y": 6,
+      "new_tile": -1,
+      "collision": 0
+    },
+    {
+      "room": "3,2",
+      "layer": "block",
+      "x": 20,
+      "y": 4,
+      "new_tile": -1,
+      "collision": 0
+    },
+    {
+      "room": "0,3",
+      "layer": "floor",
+      "x": 9,
+      "y": 10,
+      "collision": 0
+    },
+    {
+      "room": "0,3",
+      "layer": "floor",
+      "x": 10,
+      "y": 10,
+      "collision": 0
+    },
+    {
+      "room": "0,3",
+      "layer": "floor",
+      "x": 11,
+      "y": 10,
+      "collision": 0
+    },
+    {
+      "room": "0,3",
+      "layer": "floor",
+      "x": 12,
+      "y": 10,
+      "collision": 0
+    }
+
+  ],
+  "espada_inicio": [
+    {
+      "room": "0,0",
+      "x": 9,
+      "y": 9,
+      "collision": 0
+    },
+    {
+      "room": "0,0",
+      "x": 10,
+      "y": 9,
+      "collision": 0
+    },
+    {
+      "room": "0,0",
+      "x": 11,
+      "y": 9,
+      "collision": 0
+    },
+    {
+      "room": "0,0",
+      "x": 12,
+      "y": 9,
+      "collision": 0
+    }
+  ],
+  "puente_abierto": [
+    {
+      "room": "7,2",
+      "x": 14,
+      "y": 8,
+      "collision": 0
+    }
+  ]
+}
